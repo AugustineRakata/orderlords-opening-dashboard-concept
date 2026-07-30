@@ -1,65 +1,953 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Orderlords Opening Dashboard Concept</title>
 
-<html><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Orderlords Dashboard Mockups</title><style>
-:root{--bg:#070A0F;--card:#111827;--card2:#0d1422;--line:#263248;--txt:#f8fafc;--mut:#94a3b8;--green:#22c55e;--orange:#f97316;--red:#ef4444;--blue:#38bdf8;--purple:#a855f7;--yellow:#eab308}*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}body{margin:0;background:radial-gradient(circle at top left,#172033,#070A0F 45%);color:var(--txt);font-family:Inter,Arial,sans-serif;padding:26px}.wrap{max-width:1440px;margin:auto}.hero{display:flex;justify-content:space-between;align-items:end;margin-bottom:22px}.eyebrow{color:var(--blue);font-weight:800;letter-spacing:.18em;font-size:12px}.hero h1{font-size:38px;margin:6px 0 0}.hero p{margin:6px 0;color:var(--mut)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.mock{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:18px;box-shadow:0 20px 80px rgba(0,0,0,.35)}.mock h2{margin:0 0 4px;font-size:20px}.desc{color:var(--mut);font-size:13px;margin:0 0 16px;line-height:1.35}.dash{min-height:900px;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:16px;overflow:visible;position:relative}.dash:before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(56,189,248,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.035) 1px,transparent 1px);background-size:30px 30px;pointer-events:none}.top,.row,.cols{position:relative;display:flex;gap:10px}.top{justify-content:space-between;align-items:center;margin-bottom:14px}.brand{font-weight:900;letter-spacing:.08em}.pill{border:1px solid var(--line);background:#0c1220;border-radius:999px;padding:7px 10px;color:var(--mut);font-size:12px}.score{font-size:42px;font-weight:900}.good{color:var(--green)}.warn{color:var(--orange)}.bad{color:var(--red)}.info{color:var(--blue)}.purple{color:var(--purple)}.cards{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}.card{background:linear-gradient(180deg,#121b2d,#0c1220);border:1px solid var(--line);border-radius:14px;padding:12px;min-height:92px}.label{font-size:11px;color:var(--mut);letter-spacing:.08em;font-weight:800}.num{font-size:26px;font-weight:900;margin-top:8px}.mini{font-size:12px;color:var(--mut);margin-top:4px}.cols{display:grid;grid-template-columns:1.1fr 1.3fr .9fr;gap:10px}.panel{background:rgba(17,24,39,.92);border:1px solid var(--line);border-radius:14px;padding:12px;min-height:180px}.panel h3{font-size:13px;margin:0 0 12px;color:#dbeafe;text-transform:uppercase;letter-spacing:.08em}.bar{height:9px;background:#1f2937;border-radius:999px;overflow:hidden;margin:7px 0 10px}.fill{height:100%;border-radius:999px}.list{display:grid;gap:8px}.item{display:flex;justify-content:space-between;align-items:center;padding:9px;border-radius:10px;background:#0b1120;border:1px solid rgba(255,255,255,.06);font-size:13px}.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.cell{aspect-ratio:1;border-radius:8px;background:#172033;border:1px solid #263248;display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--mut)}.cell.g{background:rgba(34,197,94,.22);color:#bbf7d0}.cell.o{background:rgba(249,115,22,.22);color:#fed7aa}.cell.r{background:rgba(239,68,68,.22);color:#fecaca}.timeline{display:grid;gap:10px}.tl{border-left:3px solid var(--blue);padding-left:10px;font-size:12px;color:#cbd5e1}.bigpanel{position:relative;background:rgba(17,24,39,.9);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px}.radar{height:180px;border-radius:12px;background:conic-gradient(from 210deg,var(--green),var(--yellow),var(--orange),var(--red),var(--purple),var(--blue),var(--green));padding:10px}.radar div{height:100%;border-radius:10px;background:#09111f;display:flex;align-items:center;justify-content:center;text-align:center}.rank{font-size:16px;font-weight:900}.phone{width:170px;height:340px;border-radius:28px;background:#05070b;border:1px solid #334155;margin:auto;padding:14px;box-shadow:inset 0 0 0 4px #101827}.phone .card{min-height:auto;margin-bottom:8px}.phone .num{font-size:22px}.phone .item{font-size:11px;padding:7px}.split{display:grid;grid-template-columns:.7fr 1.3fr;gap:10px;position:relative}.gauge{width:146px;height:146px;border-radius:50%;background:conic-gradient(var(--green) 0 76%,#1f2937 76%);display:grid;place-items:center;margin:10px auto}.gauge span{width:105px;height:105px;border-radius:50%;background:#09111f;display:grid;place-items:center;font-size:30px;font-weight:900}.table{width:100%;border-collapse:separate;border-spacing:0 7px;font-size:12px}.table td{padding:8px;background:#0b1120}.table td:first-child{border-radius:8px 0 0 8px}.table td:last-child{border-radius:0 8px 8px 0;text-align:right;font-weight:800}.tag{font-size:10px;border-radius:999px;padding:4px 7px;background:#172033;color:#cbd5e1}.footer{margin-top:18px;color:var(--mut);font-size:13px;line-height:1.45}
-/* Cleaner operational dashboard edits */
-.cards{grid-template-columns:repeat(5,1fr);gap:8px}.employee-card{min-height:126px;padding:8px;position:relative}.employee-card h3{font-size:10px;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mugshot{width:58px;height:58px;border-radius:14px;margin:0 auto 6px;background:linear-gradient(135deg,#1f2937,#0f172a);border:2px solid #334155;display:grid;place-items:center;font-weight:900;font-size:18px;color:#cbd5e1;position:relative;overflow:hidden}.mugshot:before{content:'';width:20px;height:20px;border-radius:50%;background:#64748b;position:absolute;top:10px}.mugshot:after{content:'';width:40px;height:22px;border-radius:50% 50% 0 0;background:#64748b;position:absolute;bottom:6px}.mugshot span{position:relative;z-index:1;color:#f8fafc;text-shadow:0 1px 3px #000}.shifted .mugshot{border-color:var(--blue);box-shadow:0 0 0 3px rgba(56,189,248,.20),0 0 20px rgba(56,189,248,.25)}.shift-badge{position:absolute;right:7px;top:30px;background:var(--blue);color:#031018;border-radius:999px;padding:3px 6px;font-size:8px;font-weight:900;letter-spacing:.06em}.attendance{font-size:10px;text-align:center;color:#cbd5e1;line-height:1.2}.attendance b{display:block;font-size:14px;color:#f8fafc}.task-tile{background:rgba(239,68,68,.24)!important;border-color:rgba(239,68,68,.55)!important}.task-tile b{color:#fecaca!important}.task-tile.done{background:rgba(34,197,94,.22)!important;border-color:rgba(34,197,94,.55)!important}.task-tile.done b{color:#bbf7d0!important}.prep-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:3px}.prep-grid .cell{border-radius:4px;font-size:8px;min-height:13px;aspect-ratio:1.25}.prep-grid .cell.r{background:rgba(239,68,68,.36);border-color:rgba(239,68,68,.65);color:#fecaca}.prep-grid .cell.g{background:rgba(34,197,94,.34);border-color:rgba(34,197,94,.65);color:#dcfce7}.prep-key{display:flex;justify-content:space-between;align-items:center;margin-top:8px;color:var(--mut);font-size:10px}.dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px}.dot.red{background:var(--red)}.dot.green{background:var(--green)}
+  <style>
+    :root {
+      --bg: #070A0F;
+      --panel: #111827;
+      --panel-soft: #0B1120;
+      --line: #263248;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --green: #22C55E;
+      --green-soft: rgba(34, 197, 94, 0.22);
+      --red: #EF4444;
+      --red-soft: rgba(239, 68, 68, 0.24);
+      --blue: #38BDF8;
+      --blue-soft: rgba(56, 189, 248, 0.16);
+      --orange: #F97316;
+    }
 
+    * {
+      box-sizing: border-box;
+    }
 
-.store-status{position:relative;margin-bottom:12px;background:linear-gradient(90deg,rgba(239,68,68,.22),rgba(249,115,22,.12));border:1px solid rgba(239,68,68,.55);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:12px}.store-status.ready{background:linear-gradient(90deg,rgba(34,197,94,.28),rgba(56,189,248,.12));border-color:rgba(34,197,94,.65)}.status-goal{font-size:11px;color:#cbd5e1;letter-spacing:.12em;font-weight:900;text-transform:uppercase}.status-main{font-size:20px;font-weight:950;margin-top:2px}.status-sub{font-size:11px;color:var(--mut);margin-top:2px}.online-badge{background:#22c55e;color:#04130a;border-radius:999px;padding:8px 10px;font-weight:950;font-size:12px;white-space:nowrap;box-shadow:0 0 24px rgba(34,197,94,.25)}.offline-badge{background:#ef4444;color:#fff;border-radius:999px;padding:8px 10px;font-weight:950;font-size:12px;white-space:nowrap}.staff-carousel{overflow:hidden;position:relative;max-width:100%;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:8px;background:rgba(5,10,18,.55);margin-bottom:12px}.staff-track{display:flex;gap:8px;width:max-content;max-width:none;animation:staffScroll 34s linear infinite}.staff-carousel:hover .staff-track{animation-play-state:paused}.staff-track .employee-card{width:104px;flex:0 0 104px;min-height:118px}.staff-track .employee-card h3{font-size:8px;letter-spacing:.02em}.staff-track .mugshot{width:50px;height:50px;border-radius:12px}.staff-track .attendance b{font-size:12px}.staff-track .shift-badge{top:28px;right:5px;font-size:7px;padding:2px 5px}@keyframes staffScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.staff-track{animation:none;flex-wrap:wrap;width:auto}}.cards{display:block!important}
+    html,
+    body {
+      margin: 0;
+      max-width: 100%;
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at top left, #172033, #070A0F 42%),
+        #070A0F;
+      color: var(--text);
+      font-family: Inter, Arial, sans-serif;
+    }
 
-@media(max-width:1100px){.grid{grid-template-columns:1fr}.dash{height:auto}.cols{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}}
+    body {
+      padding: 18px;
+    }
 
+    .dashboard-shell {
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 22px;
+      padding: 16px;
+      box-shadow: 0 20px 80px rgba(0,0,0,.35);
+    }
 
-/* Interactive editing layer */
-body.edit-mode [contenteditable="true"]{outline:1px dashed rgba(56,189,248,.55); outline-offset:2px; cursor:text; border-radius:4px;}
-body.edit-mode .editable-block{cursor:grab; position:relative;}
-body.edit-mode .editable-block.dragging{opacity:.45; cursor:grabbing;}
-body.edit-mode .editable-block:hover{box-shadow:0 0 0 2px rgba(56,189,248,.35),0 12px 28px rgba(0,0,0,.25);}
-.edit-toolbar{position:sticky;top:12px;z-index:9999;display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 18px;padding:10px 12px;background:rgba(12,18,32,.92);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);border-radius:16px;box-shadow:0 12px 38px rgba(0,0,0,.35)}
-.edit-toolbar button,.edit-toolbar select,.edit-toolbar input{background:#0b1120;color:#f8fafc;border:1px solid #263248;border-radius:10px;padding:9px 11px;font:600 13px Inter,Arial,sans-serif;min-height:38px}.edit-toolbar button{cursor:pointer}.edit-toolbar button:hover{border-color:#38bdf8}.edit-toolbar .hint{color:#94a3b8;font-size:12px;margin-left:auto}.drop-target{outline:2px solid #38bdf8!important; outline-offset:4px}.edit-toast{position:fixed;right:18px;bottom:18px;z-index:10000;background:#0c1220;color:#f8fafc;border:1px solid #263248;border-radius:12px;padding:10px 12px;box-shadow:0 16px 40px rgba(0,0,0,.45);opacity:0;transform:translateY(8px);transition:.2s}.edit-toast.show{opacity:1;transform:none}
-@media(max-width:700px){.edit-toolbar{position:relative;top:auto}.edit-toolbar .hint{width:100%;margin-left:0}}
+    .dashboard-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
 
+    .dashboard-title h1 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
 
-/* Ingredient prep grid re-added as a prominent full-width section */
-.cols{grid-template-columns:1fr 1fr!important;align-items:start}.ingredient-prep-panel{grid-column:1 / -1;min-height:0!important}.ingredient-prep-panel h3{display:flex;justify-content:space-between;align-items:center}.prep-summary{font-size:11px;color:var(--mut);font-weight:800;letter-spacing:0;text-transform:none}.prep-grid{display:grid!important;grid-template-columns:repeat(20,1fr)!important;gap:4px!important;margin-top:8px}.prep-grid .cell{aspect-ratio:1!important;min-height:18px!important;border-radius:5px!important;font-size:8px!important;font-weight:900!important;display:flex!important;align-items:center!important;justify-content:center!important}.prep-grid .cell.r{background:rgba(239,68,68,.38)!important;border-color:rgba(239,68,68,.75)!important;color:#fecaca!important}.prep-grid .cell.g{background:rgba(34,197,94,.34)!important;border-color:rgba(34,197,94,.75)!important;color:#dcfce7!important}.prep-key{display:flex!important;justify-content:space-between!important;align-items:center!important;margin-top:10px!important;color:var(--mut)!important;font-size:11px!important}.prep-key .left,.prep-key .right{display:flex;gap:12px;align-items:center}.dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}.dot.red{background:var(--red)}.dot.green{background:var(--green)}
-@media(max-width:900px){.prep-grid{grid-template-columns:repeat(12,1fr)!important}.cols{grid-template-columns:1fr!important}}
-</style></head><body class=""><div aria-label="Dashboard editor controls" class="edit-toolbar" role="toolbar">
-<button id="toggleEdit" type="button">Edit mode: off</button>
-<button data-cmd="bold" type="button"><b>Bold</b></button>
-<button data-cmd="italic" type="button"><i>Italic</i></button>
-<button id="addNote" type="button">Add note</button>
-<button id="duplicate" type="button">Duplicate selected</button>
-<button id="deleteSelected" type="button">Delete selected</button>
-<button id="saveHtml" type="button">Download edited HTML</button>
-<span class="hint">Click text to edit · drag cards/panels to rearrange</span>
-</div><div class="wrap"><div class="hero"><div><div class="eyebrow" contenteditable="false" spellcheck="true"><br/></div><h1 contenteditable="false" spellcheck="true"><br/></h1><p contenteditable="false" spellcheck="true"><br/></p></div><div class="pill" contenteditable="false" spellcheck="true">29 Jul 2026 · Concept mockup</div></div><div class="grid">
-<section class="mock editable-block" draggable="false" style="outline: rgba(56, 189, 248, 0.8) solid 2px;"><h2 contenteditable="false" spellcheck="true">ORDERLORDS OPENING PROCEDURE</h2><p class="desc" contenteditable="false" spellcheck="true">BRANCH NAME: GARDENS (78 MAYNARD STREET, CAPE TOWN)</p><div class="dash"><div class="top"><div><div class="brand" contenteditable="false" spellcheck="true"><span style="letter-spacing: 1.28px;">ELECTRICITY: 1000 Units</span></div><div class="mini" contenteditable="false" spellcheck="true"><span style="color: rgb(248, 250, 252); font-size: medium; font-weight: 900; letter-spacing: 1.28px;">GAS: 48 KG</span></div></div><div class="pill" contenteditable="false" spellcheck="true">ATTENDANCE: <b class="good">82/100</b></div></div><div class="store-status"><div><div class="status-goal">Ultimate goal: get store online</div><div class="status-main">Complete all red tiles to go online</div><div class="status-sub">Timestamp appears automatically when the final tile turns green</div></div><div class="offline-badge">NOT READY</div></div><div class="cards"><div class="staff-carousel"><div class="staff-track"><div class="panel employee-card editable-block shifted" draggable="false"><h3>MOLLYN (ID #: 1)</h3><div class="mugshot"><span>MO</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>70%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>APHIWE (ID #: 2)</h3><div class="mugshot"><span>AP</span></div><div class="attendance">Attendance discipline<b>72%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>LUCKY (ID #: 3)</h3><div class="mugshot"><span>LU</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>74%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>SOLULELE (ID #: 4)</h3><div class="mugshot"><span>SO</span></div><div class="attendance">Attendance discipline<b>90%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>THANDO (ID #: 5)</h3><div class="mugshot"><span>TH</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>86%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>ZINHLE (ID #: 6)</h3><div class="mugshot"><span>ZI</span></div><div class="attendance">Attendance discipline<b>81%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>SIPHO (ID #: 7)</h3><div class="mugshot"><span>SI</span></div><div class="attendance">Attendance discipline<b>78%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>NANDI (ID #: 8)</h3><div class="mugshot"><span>NA</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>88%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>LUTHO (ID #: 9)</h3><div class="mugshot"><span>LU</span></div><div class="attendance">Attendance discipline<b>75%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>AMANDA (ID #: 10)</h3><div class="mugshot"><span>AM</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>92%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>BONGANI (ID #: 11)</h3><div class="mugshot"><span>BO</span></div><div class="attendance">Attendance discipline<b>69%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>KYLE (ID #: 12)</h3><div class="mugshot"><span>KY</span></div><div class="attendance">Attendance discipline<b>84%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>LERATO (ID #: 13)</h3><div class="mugshot"><span>LE</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>80%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>JASON (ID #: 14)</h3><div class="mugshot"><span>JA</span></div><div class="attendance">Attendance discipline<b>77%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>MILA (ID #: 15)</h3><div class="mugshot"><span>MI</span></div><div class="attendance">Attendance discipline<b>83%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>SAM (ID #: 16)</h3><div class="mugshot"><span>SA</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>79%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>KHANYA (ID #: 17)</h3><div class="mugshot"><span>KH</span></div><div class="attendance">Attendance discipline<b>91%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>DEVON (ID #: 18)</h3><div class="mugshot"><span>DE</span></div><div class="attendance">Attendance discipline<b>73%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>AYANDA (ID #: 19)</h3><div class="mugshot"><span>AY</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>87%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>REECE (ID #: 20)</h3><div class="mugshot"><span>RE</span></div><div class="attendance">Attendance discipline<b>76%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>MOLLYN (ID #: 1)</h3><div class="mugshot"><span>MO</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>70%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>APHIWE (ID #: 2)</h3><div class="mugshot"><span>AP</span></div><div class="attendance">Attendance discipline<b>72%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>LUCKY (ID #: 3)</h3><div class="mugshot"><span>LU</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>74%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>SOLULELE (ID #: 4)</h3><div class="mugshot"><span>SO</span></div><div class="attendance">Attendance discipline<b>90%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>THANDO (ID #: 5)</h3><div class="mugshot"><span>TH</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>86%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>ZINHLE (ID #: 6)</h3><div class="mugshot"><span>ZI</span></div><div class="attendance">Attendance discipline<b>81%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>SIPHO (ID #: 7)</h3><div class="mugshot"><span>SI</span></div><div class="attendance">Attendance discipline<b>78%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>NANDI (ID #: 8)</h3><div class="mugshot"><span>NA</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>88%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>LUTHO (ID #: 9)</h3><div class="mugshot"><span>LU</span></div><div class="attendance">Attendance discipline<b>75%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>AMANDA (ID #: 10)</h3><div class="mugshot"><span>AM</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>92%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>BONGANI (ID #: 11)</h3><div class="mugshot"><span>BO</span></div><div class="attendance">Attendance discipline<b>69%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>KYLE (ID #: 12)</h3><div class="mugshot"><span>KY</span></div><div class="attendance">Attendance discipline<b>84%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>LERATO (ID #: 13)</h3><div class="mugshot"><span>LE</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>80%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>JASON (ID #: 14)</h3><div class="mugshot"><span>JA</span></div><div class="attendance">Attendance discipline<b>77%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>MILA (ID #: 15)</h3><div class="mugshot"><span>MI</span></div><div class="attendance">Attendance discipline<b>83%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>SAM (ID #: 16)</h3><div class="mugshot"><span>SA</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>79%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>KHANYA (ID #: 17)</h3><div class="mugshot"><span>KH</span></div><div class="attendance">Attendance discipline<b>91%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>DEVON (ID #: 18)</h3><div class="mugshot"><span>DE</span></div><div class="attendance">Attendance discipline<b>73%</b></div></div><div class="panel employee-card editable-block shifted" draggable="false"><h3>AYANDA (ID #: 19)</h3><div class="mugshot"><span>AY</span></div><div class="shift-badge">TOMORROW</div><div class="attendance">Attendance discipline<b>87%</b></div></div><div class="panel employee-card editable-block" draggable="false"><h3>REECE (ID #: 20)</h3><div class="mugshot"><span>RE</span></div><div class="attendance">Attendance discipline<b>76%</b></div></div></div></div></div><div class="cols"><div class="panel editable-block" draggable="false" style=""><h3 contenteditable="false" spellcheck="true">EQUIPMENT READNINESS</h3><div class="list"><div class="item editable-block task-tile done" draggable="false" style=""><span contenteditable="false" spellcheck="true">Chicken Fillets Fryer</span><b class="good" contenteditable="false" spellcheck="true">ready</b></div><div class="item editable-block task-tile done" draggable="false" style=""><span contenteditable="false" spellcheck="true">Bites &amp; Wings Fryer</span><b class="good" contenteditable="false" spellcheck="true">ready</b></div><div class="item editable-block task-tile" draggable="false" style=""><span contenteditable="false" spellcheck="true">FRIES Fryer  </span><b class="warn" contenteditable="false" spellcheck="true">ready</b></div><div class="item editable-block task-tile" draggable="false" style=""><span contenteditable="false" spellcheck="true">Bun Toaster</span><b class="bad" contenteditable="false" spellcheck="true">ready</b></div></div></div><div class="panel editable-block" draggable="false" style=""><h3 contenteditable="false" spellcheck="true">EQUIPMENT READNINESS</h3><div class="list"><div class="item editable-block task-tile done" draggable="false" style=""><span contenteditable="false" spellcheck="true">Extraction Hood 1</span><b class="good" contenteditable="false" spellcheck="true">ready</b></div><div class="item editable-block task-tile done" draggable="false" style=""><span contenteditable="false" spellcheck="true">Extraction Hood 2</span><b class="good" contenteditable="false" spellcheck="true">ready</b></div><div class="item editable-block task-tile" draggable="false" style=""><span contenteditable="false" spellcheck="true">Extraction Hood 3  </span><b class="warn" contenteditable="false" spellcheck="true">ready</b></div><div class="item editable-block task-tile done" draggable="false" style=""><span contenteditable="false" spellcheck="true">Bun Toaster </span><b class="bad" contenteditable="false" spellcheck="true">ready</b></div><div class="item editable-block task-tile" draggable="false" style=""><span contenteditable="false" spellcheck="true">Bun Stamp </span><b class="bad" contenteditable="false" spellcheck="true">ready</b></div></div></div><div class="panel editable-block ingredient-prep-panel" draggable="false" style=""><h3 contenteditable="false" spellcheck="true">INGREDIENT PREP STATION<span class="prep-summary">120 ingredients · red to green as completed</span></h3><div aria-label="120 ingredient prep status tiles" class="prep-grid"><div class="cell g" title="Ingredient 1: done">1</div><div class="cell g" title="Ingredient 2: done">2</div><div class="cell g" title="Ingredient 3: done">3</div><div class="cell g" title="Ingredient 4: done">4</div><div class="cell g" title="Ingredient 5: done">5</div><div class="cell g" title="Ingredient 6: done">6</div><div class="cell g" title="Ingredient 7: done">7</div><div class="cell g" title="Ingredient 8: done">8</div><div class="cell g" title="Ingredient 9: done">9</div><div class="cell g" title="Ingredient 10: done">10</div><div class="cell g" title="Ingredient 11: done">11</div><div class="cell g" title="Ingredient 12: done">12</div><div class="cell g" title="Ingredient 13: done">13</div><div class="cell g" title="Ingredient 14: done">14</div><div class="cell g" title="Ingredient 15: done">15</div><div class="cell g" title="Ingredient 16: done">16</div><div class="cell g" title="Ingredient 17: done">17</div><div class="cell g" title="Ingredient 18: done">18</div><div class="cell g" title="Ingredient 19: done">19</div><div class="cell g" title="Ingredient 20: done">20</div><div class="cell g" title="Ingredient 21: done">21</div><div class="cell g" title="Ingredient 22: done">22</div><div class="cell g" title="Ingredient 23: done">23</div><div class="cell g" title="Ingredient 24: done">24</div><div class="cell g" title="Ingredient 25: done">25</div><div class="cell g" title="Ingredient 26: done">26</div><div class="cell g" title="Ingredient 27: done">27</div><div class="cell g" title="Ingredient 28: done">28</div><div class="cell g" title="Ingredient 29: done">29</div><div class="cell g" title="Ingredient 30: done">30</div><div class="cell g" title="Ingredient 31: done">31</div><div class="cell g" title="Ingredient 32: done">32</div><div class="cell g" title="Ingredient 33: done">33</div><div class="cell g" title="Ingredient 34: done">34</div><div class="cell g" title="Ingredient 35: done">35</div><div class="cell g" title="Ingredient 36: done">36</div><div class="cell g" title="Ingredient 37: done">37</div><div class="cell g" title="Ingredient 38: done">38</div><div class="cell g" title="Ingredient 39: done">39</div><div class="cell g" title="Ingredient 40: done">40</div><div class="cell g" title="Ingredient 41: done">41</div><div class="cell g" title="Ingredient 42: done">42</div><div class="cell g" title="Ingredient 43: done">43</div><div class="cell g" title="Ingredient 44: done">44</div><div class="cell g" title="Ingredient 45: done">45</div><div class="cell g" title="Ingredient 46: done">46</div><div class="cell g" title="Ingredient 47: done">47</div><div class="cell g" title="Ingredient 48: done">48</div><div class="cell g" title="Ingredient 49: done">49</div><div class="cell g" title="Ingredient 50: done">50</div><div class="cell g" title="Ingredient 51: done">51</div><div class="cell g" title="Ingredient 52: done">52</div><div class="cell g" title="Ingredient 53: done">53</div><div class="cell g" title="Ingredient 54: done">54</div><div class="cell g" title="Ingredient 55: done">55</div><div class="cell g" title="Ingredient 56: done">56</div><div class="cell g" title="Ingredient 57: done">57</div><div class="cell g" title="Ingredient 58: done">58</div><div class="cell g" title="Ingredient 59: done">59</div><div class="cell g" title="Ingredient 60: done">60</div><div class="cell g" title="Ingredient 61: done">61</div><div class="cell g" title="Ingredient 62: done">62</div><div class="cell g" title="Ingredient 63: done">63</div><div class="cell g" title="Ingredient 64: done">64</div><div class="cell g" title="Ingredient 65: done">65</div><div class="cell g" title="Ingredient 66: done">66</div><div class="cell g" title="Ingredient 67: done">67</div><div class="cell g" title="Ingredient 68: done">68</div><div class="cell g" title="Ingredient 69: done">69</div><div class="cell g" title="Ingredient 70: done">70</div><div class="cell g" title="Ingredient 71: done">71</div><div class="cell g" title="Ingredient 72: done">72</div><div class="cell r" title="Ingredient 73: not prepped">73</div><div class="cell r" title="Ingredient 74: not prepped">74</div><div class="cell r" title="Ingredient 75: not prepped">75</div><div class="cell r" title="Ingredient 76: not prepped">76</div><div class="cell g" title="Ingredient 77: done">77</div><div class="cell r" title="Ingredient 78: not prepped">78</div><div class="cell r" title="Ingredient 79: not prepped">79</div><div class="cell r" title="Ingredient 80: not prepped">80</div><div class="cell g" title="Ingredient 81: done">81</div><div class="cell r" title="Ingredient 82: not prepped">82</div><div class="cell r" title="Ingredient 83: not prepped">83</div><div class="cell r" title="Ingredient 84: not prepped">84</div><div class="cell r" title="Ingredient 85: not prepped">85</div><div class="cell r" title="Ingredient 86: not prepped">86</div><div class="cell r" title="Ingredient 87: not prepped">87</div><div class="cell g" title="Ingredient 88: done">88</div><div class="cell r" title="Ingredient 89: not prepped">89</div><div class="cell r" title="Ingredient 90: not prepped">90</div><div class="cell r" title="Ingredient 91: not prepped">91</div><div class="cell r" title="Ingredient 92: not prepped">92</div><div class="cell r" title="Ingredient 93: not prepped">93</div><div class="cell g" title="Ingredient 94: done">94</div><div class="cell r" title="Ingredient 95: not prepped">95</div><div class="cell r" title="Ingredient 96: not prepped">96</div><div class="cell r" title="Ingredient 97: not prepped">97</div><div class="cell r" title="Ingredient 98: not prepped">98</div><div class="cell r" title="Ingredient 99: not prepped">99</div><div class="cell r" title="Ingredient 100: not prepped">100</div><div class="cell g" title="Ingredient 101: done">101</div><div class="cell r" title="Ingredient 102: not prepped">102</div><div class="cell r" title="Ingredient 103: not prepped">103</div><div class="cell r" title="Ingredient 104: not prepped">104</div><div class="cell r" title="Ingredient 105: not prepped">105</div><div class="cell r" title="Ingredient 106: not prepped">106</div><div class="cell r" title="Ingredient 107: not prepped">107</div><div class="cell r" title="Ingredient 108: not prepped">108</div><div class="cell g" title="Ingredient 109: done">109</div><div class="cell r" title="Ingredient 110: not prepped">110</div><div class="cell r" title="Ingredient 111: not prepped">111</div><div class="cell r" title="Ingredient 112: not prepped">112</div><div class="cell r" title="Ingredient 113: not prepped">113</div><div class="cell r" title="Ingredient 114: not prepped">114</div><div class="cell r" title="Ingredient 115: not prepped">115</div><div class="cell g" title="Ingredient 116: done">116</div><div class="cell r" title="Ingredient 117: not prepped">117</div><div class="cell r" title="Ingredient 118: not prepped">118</div><div class="cell r" title="Ingredient 119: not prepped">119</div><div class="cell r" title="Ingredient 120: not prepped">120</div></div><div class="prep-key"><div class="left"><span><i class="dot red"></i>Not prepped</span><span><i class="dot green"></i>Done</span></div><div class="right">Visible at a glance: 120 total tiles</div></div></div></div></div></section>
-</div><div class="footer">These are intentionally different: one executive/control-room, one people/progression, and one branch-manager/mobile. The strongest final product could combine Direction 1 for owners with Direction 3 for store teams.</div></div>
-<script>
-(function(){
-  const editableSelector='h1,h2,h3,p,.eyebrow,.pill,.brand,.mini,.label,.num,.item span,.item b,.tl,.rank,.tag,.cell,td';
-  const blockSelector='.mock,.card,.panel,.bigpanel,.item,.tl,.cell';
-  let editMode=true, selected=null, dragged=null;
-  const toast=document.createElement('div'); toast.className='edit-toast'; document.body.appendChild(toast);
-  function notify(msg){toast.textContent=msg;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800)}
-  function init(){
-    document.querySelectorAll(editableSelector).forEach(el=>{el.setAttribute('contenteditable','true'); el.spellcheck=true;});
-    document.querySelectorAll(blockSelector).forEach(el=>{el.classList.add('editable-block'); el.setAttribute('draggable','true');});
-  }
-  init();
-  document.addEventListener('click',e=>{const b=e.target.closest('.editable-block'); if(!b||e.target.closest('.edit-toolbar'))return; if(selected)selected.style.outline=''; selected=b; selected.style.outline='2px solid rgba(56,189,248,.8)';},true);
-  document.addEventListener('dragstart',e=>{if(!editMode)return e.preventDefault(); dragged=e.target.closest('.editable-block'); if(!dragged)return; dragged.classList.add('dragging'); e.dataTransfer.effectAllowed='move';});
-  document.addEventListener('dragend',()=>{if(dragged)dragged.classList.remove('dragging'); document.querySelectorAll('.drop-target').forEach(x=>x.classList.remove('drop-target')); dragged=null;});
-  document.addEventListener('dragover',e=>{const target=e.target.closest('.editable-block'); if(!dragged||!target||target===dragged||target.contains(dragged))return; e.preventDefault(); target.classList.add('drop-target');});
-  document.addEventListener('dragleave',e=>{const target=e.target.closest('.editable-block'); if(target)target.classList.remove('drop-target');});
-  document.addEventListener('drop',e=>{const target=e.target.closest('.editable-block'); if(!dragged||!target||target===dragged||target.contains(dragged))return; e.preventDefault(); target.classList.remove('drop-target'); const r=target.getBoundingClientRect(); const before=e.clientY<r.top+r.height/2; target.parentNode.insertBefore(dragged,before?target:target.nextSibling); notify('Moved element');});
-  document.querySelectorAll('[data-cmd]').forEach(btn=>btn.addEventListener('click',()=>document.execCommand(btn.dataset.cmd,false,null)));
-  document.getElementById('toggleEdit').onclick=()=>{editMode=!editMode; document.body.classList.toggle('edit-mode',editMode); document.querySelectorAll('[contenteditable]').forEach(el=>el.contentEditable=editMode); document.querySelectorAll('.editable-block').forEach(el=>el.draggable=editMode); document.getElementById('toggleEdit').textContent='Edit mode: '+(editMode?'on':'off');};
-  document.getElementById('addNote').onclick=()=>{const note=document.createElement('div'); note.className='bigpanel editable-block'; note.draggable=true; note.innerHTML='<div class="label" contenteditable="true">NEW NOTE</div><div class="num" contenteditable="true">Type your heading</div><div class="mini" contenteditable="true">Add details here.</div>'; (selected?.parentNode||document.querySelector('.dash')||document.body).appendChild(note); selected=note; notify('Note added');};
-  document.getElementById('duplicate').onclick=()=>{if(!selected)return notify('Select an element first'); const clone=selected.cloneNode(true); selected.after(clone); init(); notify('Duplicated element');};
-  document.getElementById('deleteSelected').onclick=()=>{if(!selected)return notify('Select an element first'); selected.remove(); selected=null; notify('Deleted element');};
-  document.getElementById('saveHtml').onclick=()=>{if(selected)selected.style.outline=''; const clone=document.documentElement.cloneNode(true); clone.querySelectorAll('.edit-toast').forEach(x=>x.remove()); const blob=new Blob(['<!doctype html>\n'+clone.outerHTML],{type:'text/html'}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='orderlords-dashboard-interactive-edited.html'; a.click(); URL.revokeObjectURL(a.href);};
-})();
-</script>
-</body></html>
+    .dashboard-title p {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .date-pill {
+      border: 1px solid var(--line);
+      background: #0C1220;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 7px 10px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .dashboard {
+      position: relative;
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 14px;
+    }
+
+    .dashboard::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(rgba(56,189,248,.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(56,189,248,.035) 1px, transparent 1px);
+      background-size: 30px 30px;
+      pointer-events: none;
+    }
+
+    .dashboard > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .utility-status {
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .utility-status span {
+      display: block;
+      margin-top: 3px;
+    }
+
+    .attendance-pill {
+      border: 1px solid var(--line);
+      background: #0C1220;
+      border-radius: 999px;
+      padding: 7px 10px;
+      color: var(--muted);
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .attendance-pill b {
+      color: var(--green);
+    }
+
+    /* Store readiness banner */
+
+    .store-status {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+      padding: 11px 13px;
+      border-radius: 14px;
+      border: 1px solid rgba(239, 68, 68, 0.58);
+      background: linear-gradient(90deg, rgba(239,68,68,.24), rgba(249,115,22,.10));
+    }
+
+    .store-status.ready {
+      border-color: rgba(34,197,94,.65);
+      background: linear-gradient(90deg, rgba(34,197,94,.26), rgba(56,189,248,.10));
+    }
+
+    .status-goal {
+      color: #CBD5E1;
+      font-size: 10px;
+      font-weight: 950;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .status-main {
+      margin-top: 2px;
+      font-size: 18px;
+      font-weight: 950;
+      line-height: 1.15;
+    }
+
+    .status-sub {
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .online-badge,
+    .offline-badge {
+      border-radius: 999px;
+      padding: 8px 11px;
+      font-size: 12px;
+      font-weight: 950;
+      white-space: nowrap;
+    }
+
+    .online-badge {
+      background: var(--green);
+      color: #04130A;
+      box-shadow: 0 0 24px rgba(34,197,94,.25);
+    }
+
+    .offline-badge {
+      background: var(--red);
+      color: #FFFFFF;
+    }
+
+    /* Staff carousel */
+
+    .staff-carousel {
+      overflow: hidden;
+      max-width: 100%;
+      margin-bottom: 10px;
+      padding: 8px;
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 14px;
+      background: rgba(5,10,18,.55);
+    }
+
+    .staff-track {
+      display: flex;
+      gap: 8px;
+      width: max-content;
+      animation: staffScroll 36s linear infinite;
+    }
+
+    .staff-carousel:hover .staff-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes staffScroll {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .employee-card {
+      position: relative;
+      flex: 0 0 96px;
+      width: 96px;
+      min-height: 108px;
+      padding: 6px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: linear-gradient(180deg, #121B2D, #0C1220);
+    }
+
+    .employee-card h3 {
+      margin: 0 0 5px;
+      color: #DBEAFE;
+      font-size: 7.8px;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .mugshot {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      margin: 0 auto 5px;
+      overflow: hidden;
+      border: 2px solid #334155;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #1F2937, #0F172A);
+      color: #F8FAFC;
+      font-weight: 950;
+      font-size: 14px;
+      text-shadow: 0 1px 3px #000;
+    }
+
+    .mugshot::before {
+      content: "";
+      position: absolute;
+      top: 8px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #64748B;
+    }
+
+    .mugshot::after {
+      content: "";
+      position: absolute;
+      bottom: 5px;
+      width: 32px;
+      height: 18px;
+      border-radius: 50% 50% 0 0;
+      background: #64748B;
+    }
+
+    .mugshot span {
+      position: relative;
+      z-index: 1;
+    }
+
+    .employee-card.shifted .mugshot {
+      border-color: var(--blue);
+      box-shadow:
+        0 0 0 3px rgba(56,189,248,.20),
+        0 0 20px rgba(56,189,248,.25);
+    }
+
+    .shift-badge {
+      position: absolute;
+      top: 26px;
+      right: 5px;
+      background: var(--blue);
+      color: #031018;
+      border-radius: 999px;
+      padding: 2px 5px;
+      font-size: 6.8px;
+      font-weight: 950;
+      letter-spacing: 0.05em;
+    }
+
+    .attendance {
+      color: #CBD5E1;
+      font-size: 8.8px;
+      line-height: 1.2;
+      text-align: center;
+    }
+
+    .attendance b {
+      display: block;
+      margin-top: 1px;
+      color: #FFFFFF;
+      font-size: 12px;
+    }
+
+    /* Main content */
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .panel {
+      min-height: 0;
+      padding: 11px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(17,24,39,.92);
+    }
+
+    .panel h2 {
+      margin: 0 0 8px;
+      color: #DBEAFE;
+      font-size: 12px;
+      font-weight: 950;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Equipment readiness */
+
+    .equipment-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 7px;
+    }
+
+    .equipment-tile {
+      min-height: 38px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 9px;
+      border-radius: 9px;
+      border: 1px solid rgba(239,68,68,.58);
+      background: rgba(239,68,68,.22);
+      font-size: 11px;
+    }
+
+    .equipment-tile.done {
+      border-color: rgba(34,197,94,.62);
+      background: rgba(34,197,94,.22);
+    }
+
+    .equipment-tile span {
+      min-width: 0;
+      overflow: hidden;
+      color: #F8FAFC;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .equipment-tile b {
+      flex: 0 0 auto;
+      color: #FECACA;
+      font-size: 10px;
+      font-weight: 950;
+      text-transform: uppercase;
+    }
+
+    .equipment-tile.done b {
+      color: #BBF7D0;
+    }
+
+    /* Ingredient prep */
+
+    .ingredient-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 7px;
+    }
+
+    .ingredient-header h2 {
+      margin: 0;
+    }
+
+    .prep-summary {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .prep-grid {
+      display: grid;
+      grid-template-columns: repeat(30, minmax(0, 1fr));
+      gap: 2px;
+    }
+
+    .ingredient-tile {
+      display: grid;
+      place-items: center;
+      min-height: 10px;
+      aspect-ratio: 1.35;
+      border-radius: 3px;
+      border: 1px solid rgba(239,68,68,.72);
+      background: rgba(239,68,68,.38);
+      color: #FECACA;
+    }
+
+    .ingredient-tile.done {
+      border-color: rgba(34,197,94,.72);
+      background: rgba(34,197,94,.35);
+      color: #DCFCE7;
+    }
+
+    .ingredient-tile::after {
+      content: "";
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: currentColor;
+      opacity: 0.95;
+    }
+
+    .prep-key {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .prep-key-left {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      margin-right: 5px;
+      border-radius: 2px;
+      vertical-align: -1px;
+    }
+
+    .dot.red {
+      background: var(--red);
+    }
+
+    .dot.green {
+      background: var(--green);
+    }
+
+    @media (max-width: 1000px) {
+      body {
+        padding: 12px;
+      }
+
+      .equipment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .prep-grid {
+        grid-template-columns: repeat(20, minmax(0, 1fr));
+      }
+
+      .store-status,
+      .top-row,
+      .dashboard-header {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .date-pill,
+      .attendance-pill {
+        white-space: normal;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .staff-track {
+        width: auto;
+        flex-wrap: wrap;
+        animation: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="dashboard-shell">
+    <header class="dashboard-header">
+      <div class="dashboard-title">
+        <h1>ORDERLORDS OPENING PROCEDURE</h1>
+        <p>Branch name: Gardens — 78 Maynard Street, Cape Town</p>
+      </div>
+
+      <div class="date-pill">30 Jul 2026 · Concept review</div>
+    </header>
+
+    <section class="dashboard" aria-label="Orderlords opening dashboard">
+      <div class="top-row">
+        <div class="utility-status">
+          <span>Electricity: 1000 Units</span>
+          <span>Gas: 48 KG</span>
+        </div>
+
+        <div class="attendance-pill">
+          Attendance: <b>82/100</b>
+        </div>
+      </div>
+
+      <!-- Store readiness goal -->
+      <section class="store-status" aria-label="Store readiness status">
+        <div>
+          <div class="status-goal">Ultimate goal: get store online</div>
+          <div class="status-main">Complete all red tiles to go online</div>
+          <div class="status-sub">Timestamp appears automatically when the final tile turns green</div>
+        </div>
+
+        <div class="offline-badge">NOT READY</div>
+      </section>
+
+      <!-- Staff carousel -->
+      <section class="staff-carousel" aria-label="Staff roster carousel">
+        <div class="staff-track">
+          <!-- First set -->
+          <div class="employee-card shifted">
+            <h3>MOLLYN · ID #1</h3>
+            <div class="mugshot"><span>MO</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>70%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>APHIWE · ID #2</h3>
+            <div class="mugshot"><span>AP</span></div>
+            <div class="attendance">Attendance discipline <b>72%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>LUCKY · ID #3</h3>
+            <div class="mugshot"><span>LU</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>74%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>SOLULELE · ID #4</h3>
+            <div class="mugshot"><span>SO</span></div>
+            <div class="attendance">Attendance discipline <b>90%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>THANDO · ID #5</h3>
+            <div class="mugshot"><span>TH</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>86%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>ZINHLE · ID #6</h3>
+            <div class="mugshot"><span>ZI</span></div>
+            <div class="attendance">Attendance discipline <b>81%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>SIPHO · ID #7</h3>
+            <div class="mugshot"><span>SI</span></div>
+            <div class="attendance">Attendance discipline <b>78%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>NANDI · ID #8</h3>
+            <div class="mugshot"><span>NA</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>88%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>LUTHO · ID #9</h3>
+            <div class="mugshot"><span>LU</span></div>
+            <div class="attendance">Attendance discipline <b>75%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>AMANDA · ID #10</h3>
+            <div class="mugshot"><span>AM</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>92%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>BONGANI · ID #11</h3>
+            <div class="mugshot"><span>BO</span></div>
+            <div class="attendance">Attendance discipline <b>69%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>KYLE · ID #12</h3>
+            <div class="mugshot"><span>KY</span></div>
+            <div class="attendance">Attendance discipline <b>84%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>LERATO · ID #13</h3>
+            <div class="mugshot"><span>LE</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>80%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>JASON · ID #14</h3>
+            <div class="mugshot"><span>JA</span></div>
+            <div class="attendance">Attendance discipline <b>77%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>MILA · ID #15</h3>
+            <div class="mugshot"><span>MI</span></div>
+            <div class="attendance">Attendance discipline <b>83%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>SAM · ID #16</h3>
+            <div class="mugshot"><span>SA</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>79%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>KHANYA · ID #17</h3>
+            <div class="mugshot"><span>KH</span></div>
+            <div class="attendance">Attendance discipline <b>91%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>DEVON · ID #18</h3>
+            <div class="mugshot"><span>DE</span></div>
+            <div class="attendance">Attendance discipline <b>73%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>AYANDA · ID #19</h3>
+            <div class="mugshot"><span>AY</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>87%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>REECE · ID #20</h3>
+            <div class="mugshot"><span>RE</span></div>
+            <div class="attendance">Attendance discipline <b>76%</b></div>
+          </div>
+
+          <!-- Duplicate set for seamless auto-scroll -->
+          <div class="employee-card shifted">
+            <h3>MOLLYN · ID #1</h3>
+            <div class="mugshot"><span>MO</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>70%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>APHIWE · ID #2</h3>
+            <div class="mugshot"><span>AP</span></div>
+            <div class="attendance">Attendance discipline <b>72%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>LUCKY · ID #3</h3>
+            <div class="mugshot"><span>LU</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>74%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>SOLULELE · ID #4</h3>
+            <div class="mugshot"><span>SO</span></div>
+            <div class="attendance">Attendance discipline <b>90%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>THANDO · ID #5</h3>
+            <div class="mugshot"><span>TH</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>86%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>ZINHLE · ID #6</h3>
+            <div class="mugshot"><span>ZI</span></div>
+            <div class="attendance">Attendance discipline <b>81%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>SIPHO · ID #7</h3>
+            <div class="mugshot"><span>SI</span></div>
+            <div class="attendance">Attendance discipline <b>78%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>NANDI · ID #8</h3>
+            <div class="mugshot"><span>NA</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>88%</b></div>
+          </div>
+
+          <div class="employee-card">
+            <h3>LUTHO · ID #9</h3>
+            <div class="mugshot"><span>LU</span></div>
+            <div class="attendance">Attendance discipline <b>75%</b></div>
+          </div>
+
+          <div class="employee-card shifted">
+            <h3>AMANDA · ID #10</h3>
+            <div class="mugshot"><span>AM</span></div>
+            <div class="shift-badge">TOMORROW</div>
+            <div class="attendance">Attendance discipline <b>92%</b></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="main-grid">
+        <!-- Equipment readiness -->
+        <section class="panel" aria-label="Equipment readiness">
+          <h2>Equipment Readiness</h2>
+
+          <div class="equipment-grid">
+            <div class="equipment-tile done"><span>Chicken Fillets Fryer</span><b>Ready</b></div>
+            <div class="equipment-tile done"><span>Bites & Wings Fryer</span><b>Ready</b></div>
+            <div class="equipment-tile done"><span>Fries Fryer</span><b>Ready</b></div>
+            <div class="equipment-tile"><span>Bun Toaster</span><b>Check</b></div>
+
+            <div class="equipment-tile done"><span>Extraction Hood 1</span><b>Ready</b></div>
+            <div class="equipment-tile done"><span>Extraction Hood 2</span><b>Ready</b></div>
+            <div class="equipment-tile"><span>Extraction Hood 3</span><b>Check</b></div>
+            <div class="equipment-tile done"><span>Bun Stamp</span><b>Ready</b></div>
+
+            <div class="equipment-tile done"><span>Grill / Hot Plate</span><b>Ready</b></div>
+            <div class="equipment-tile done"><span>Cold Room</span><b>Ready</b></div>
+            <div class="equipment-tile done"><span>Freezer</span><b>Ready</b></div>
+            <div class="equipment-tile done"><span>POS Terminal</span><b>Ready</b></div>
+
+            <div class="equipment-tile done"><span>Receipt Printer</span><b>Ready</b></div>
+            <div class="equipment-tile"><span>Delivery Tablet</span><b>Check</b></div>
+            <div class="equipment-tile done"><span>Soda Machine</span><b>Ready</b></div>
+            <div class="equipment-tile done"><span>Packaging Station</span><b>Ready</b></div>
+
+            <div class="equipment-tile done"><span>Handwash Sink</span><b>Ready</b></div>
+            <div class="equipment-tile done"><span>Sanitiser Station</span><b>Ready</b></div>
+            <div class="equipment-tile"><span>Fire Equipment</span><b>Check</b></div>
+            <div class="equipment-tile"><span>Backup Lights</span><b>Check</b></div>
+          </div>
+        </section>
+
+        <!-- Ingredient prep station -->
+        <section class="panel" aria-label="Ingredient prep station">
+          <div class="ingredient-header">
+            <h2>Ingredient Prep Station</h2>
+            <div class="prep-summary">120 ingredients · red to green as completed</div>
+          </div>
+
+          <div class="prep-grid" aria-label="120 ingredient prep tiles">
+            <!-- 120 compact ingredient status blocks -->
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile done"></div>
+
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile"></div>
+
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile done"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+            <div class="ingredient-tile"></div>
+          </div>
+
+          <div class="prep-key">
+            <div class="prep-key-left">
+              <span><i class="dot red"></i>Not prepped</span>
+              <span><i class="dot green"></i>Done</span>
+            </div>
+            <div>Visible at a glance: 120 total tiles</div>
+          </div>
+        </section>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
